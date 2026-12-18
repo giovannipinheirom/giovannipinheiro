@@ -6,6 +6,7 @@ Personal portfolio site. Static HTML, CSS and JavaScript, no build step.
 - `index.html` - the whole site (styles and scripts inline)
 - `giovanni.jpg` - profile photo
 - `favicon.svg` - tab icon
+- `resume.pdf` - resume linked from the site (replace it when the resume changes)
 - `vercel.json` - Vercel settings (clean URLs, image caching)
 
 ## Run locally
